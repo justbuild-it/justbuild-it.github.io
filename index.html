@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Primary SEO Meta Tags -->
+    <title>IriScale — AI Marketing Platform | Strategy, Content & Distribution in One Conversation</title>
+    <meta name="description" content="IriScale is the AI-powered B2B marketing platform that plans, recommends, and executes your entire marketing operation. 19 skills, 78 tools, one chat interface. Replace your marketing stack.">
+    <meta name="keywords" content="AI marketing platform, B2B SaaS marketing, marketing automation, AI content creation, social media management, AI search optimization, competitive intelligence, marketing strategy, lead generation, buyer personas, chief marketing agent">
+    <meta name="author" content="JustBuildIt">
+    <link rel="canonical" href="https://justbuild-it.github.io">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://justbuild-it.github.io">
+    <meta property="og:title" content="IriScale — The First AI That Runs Your Entire Marketing Operation">
+    <meta property="og:description" content="AI-powered B2B marketing platform. Strategy, content creation, social media, and AI search optimization — all from one conversation. 19 skills. 78 tools. One chat.">
+    <meta property="og:site_name" content="IriScale by JustBuildIt">
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://justbuild-it.github.io">
+    <meta name="twitter:title" content="IriScale — AI Marketing Platform for B2B SaaS">
+    <meta name="twitter:description" content="The first AI that plans, recommends, and executes your entire marketing operation. Replace your marketing stack with one conversation.">
+
+    <!-- Robots -->
+    <meta name="robots" content="index, follow">
+    <meta name="googlebot" content="index, follow">
+
+    <!-- Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "IriScale",
+        "description": "AI-powered B2B marketing platform that plans, recommends, and executes your entire marketing operation from a single conversation.",
+        "url": "https://iriscale.com",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Web",
+        "offers": [
+            {
+                "@type": "Offer",
+                "name": "Startup",
+                "price": "199",
+                "priceCurrency": "USD",
+                "priceSpecification": {
+                    "@type": "UnitPriceSpecification",
+                    "billingDuration": "P1M"
+                }
+            },
+            {
+                "@type": "Offer",
+                "name": "Small Business",
+                "price": "399",
+                "priceCurrency": "USD",
+                "priceSpecification": {
+                    "@type": "UnitPriceSpecification",
+                    "billingDuration": "P1M"
+                }
+            }
+        ],
+        "creator": {
+            "@type": "Organization",
+            "name": "JustBuildIt",
+            "url": "https://github.com/justbuild-it"
+        },
+        "featureList": [
+            "AI Marketing Strategy & Assessment",
+            "Automated Content Creation",
+            "Social Media Management across 6 platforms",
+            "AI Search Optimization (ChatGPT, Gemini, Perplexity, Claude, Copilot)",
+            "Competitive Intelligence",
+            "Reddit Opportunity Discovery",
+            "Buyer Persona Mapping",
+            "Multi-tenant Organization Management"
+        ],
+        "sameAs": [
+            "https://www.linkedin.com/company/iriscale",
+            "https://www.facebook.com/iriscale",
+            "https://www.instagram.com/iriscale",
+            "https://github.com/justbuild-it"
+        ]
+    }
+    </script>
+
+    <!-- Organization Schema -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "IriScale",
+        "legalName": "JustBuildIt",
+        "url": "https://iriscale.com",
+        "description": "AI-powered B2B marketing platform — strategy, content, and distribution in one conversation.",
+        "foundingDate": "2024",
+        "sameAs": [
+            "https://www.linkedin.com/company/iriscale",
+            "https://www.facebook.com/iriscale",
+            "https://www.instagram.com/iriscale",
+            "https://github.com/justbuild-it"
+        ],
+        "contactPoint": {
+            "@type": "ContactPoint",
+            "email": "dean@iriscale.com",
+            "contactType": "sales"
+        }
+    }
+    </script>
+
+    <style>
+        :root {
+            --navy: #1B3A5C;
+            --blue: #2E75B6;
+            --light-blue: #E8EEF4;
+            --white: #FFFFFF;
+            --gray: #F7F8FA;
+            --text: #333333;
+            --text-light: #666666;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+            color: var(--text);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .container {
+            max-width: 960px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* Header */
+        header {
+            background: var(--navy);
+            padding: 16px 0;
+        }
+
+        header .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header .logo {
+            color: var(--white);
+            font-size: 22px;
+            font-weight: 700;
+            text-decoration: none;
+            letter-spacing: -0.5px;
+        }
+
+        header nav a {
+            color: rgba(255, 255, 255, 0.85);
+            text-decoration: none;
+            margin-left: 28px;
+            font-size: 15px;
+            font-weight: 500;
+            transition: color 0.2s;
+        }
+
+        header nav a:hover { color: var(--white); }
+
+        /* Hero */
+        .hero {
+            background: linear-gradient(135deg, var(--navy) 0%, #2a5a8c 100%);
+            color: var(--white);
+            padding: 80px 0 72px;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 40px;
+            font-weight: 800;
+            line-height: 1.2;
+            margin-bottom: 20px;
+            letter-spacing: -1px;
+        }
+
+        .hero p {
+            font-size: 19px;
+            max-width: 680px;
+            margin: 0 auto 32px;
+            opacity: 0.9;
+            line-height: 1.7;
+        }
+
+        .btn {
+            display: inline-block;
+            background: var(--white);
+            color: var(--navy);
+            padding: 14px 36px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 16px;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+        }
+
+        .btn-outline {
+            background: transparent;
+            border: 2px solid var(--white);
+            color: var(--white);
+            margin-left: 12px;
+        }
+
+        .btn-outline:hover {
+            background: rgba(255, 255, 255, 0.1);
+        }
+
+        /* Stats Bar */
+        .stats {
+            background: var(--gray);
+            padding: 32px 0;
+            border-bottom: 1px solid #E5E7EB;
+        }
+
+        .stats .container {
+            display: flex;
+            justify-content: center;
+            gap: 64px;
+            text-align: center;
+        }
+
+        .stat-number {
+            font-size: 36px;
+            font-weight: 800;
+            color: var(--navy);
+        }
+
+        .stat-label {
+            font-size: 14px;
+            color: var(--text-light);
+            font-weight: 500;
+        }
+
+        /* Sections */
+        section {
+            padding: 64px 0;
+        }
+
+        section h2 {
+            font-size: 30px;
+            font-weight: 700;
+            color: var(--navy);
+            margin-bottom: 12px;
+            text-align: center;
+        }
+
+        section .subtitle {
+            color: var(--text-light);
+            text-align: center;
+            font-size: 17px;
+            max-width: 600px;
+            margin: 0 auto 40px;
+        }
+
+        /* How It Works */
+        .steps {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 24px;
+        }
+
+        .step {
+            text-align: center;
+            padding: 28px 16px;
+            border-radius: 12px;
+            background: var(--gray);
+        }
+
+        .step-icon {
+            font-size: 32px;
+            margin-bottom: 12px;
+        }
+
+        .step h3 {
+            font-size: 18px;
+            font-weight: 700;
+            color: var(--navy);
+            margin-bottom: 8px;
+        }
+
+        .step p {
+            font-size: 14px;
+            color: var(--text-light);
+            line-height: 1.5;
+        }
+
+        /* Capabilities */
+        .capabilities {
+            background: var(--gray);
+        }
+
+        .cap-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+
+        .cap-card {
+            background: var(--white);
+            padding: 24px;
+            border-radius: 10px;
+            border: 1px solid #E5E7EB;
+        }
+
+        .cap-card h3 {
+            font-size: 16px;
+            font-weight: 700;
+            color: var(--navy);
+            margin-bottom: 6px;
+        }
+
+        .cap-card p {
+            font-size: 14px;
+            color: var(--text-light);
+            line-height: 1.5;
+        }
+
+        /* Pricing */
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .price-card {
+            border: 2px solid #E5E7EB;
+            border-radius: 12px;
+            padding: 32px 24px;
+            text-align: center;
+            transition: border-color 0.2s;
+        }
+
+        .price-card:hover { border-color: var(--blue); }
+
+        .price-card h3 {
+            font-size: 20px;
+            color: var(--navy);
+            margin-bottom: 4px;
+        }
+
+        .price-amount {
+            font-size: 40px;
+            font-weight: 800;
+            color: var(--navy);
+            margin: 12px 0 4px;
+        }
+
+        .price-period {
+            font-size: 14px;
+            color: var(--text-light);
+            margin-bottom: 20px;
+        }
+
+        .price-card .btn {
+            width: 100%;
+            text-align: center;
+            background: var(--navy);
+            color: var(--white);
+            padding: 12px 0;
+            font-size: 14px;
+        }
+
+        /* CTA */
+        .cta {
+            background: linear-gradient(135deg, var(--navy) 0%, #2a5a8c 100%);
+            color: var(--white);
+            text-align: center;
+            padding: 64px 0;
+        }
+
+        .cta h2 {
+            color: var(--white);
+            margin-bottom: 16px;
+        }
+
+        .cta p {
+            font-size: 18px;
+            opacity: 0.9;
+            margin-bottom: 28px;
+        }
+
+        /* Footer */
+        footer {
+            background: #111827;
+            color: rgba(255, 255, 255, 0.6);
+            padding: 40px 0;
+            font-size: 14px;
+        }
+
+        footer .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        footer a {
+            color: rgba(255, 255, 255, 0.6);
+            text-decoration: none;
+            margin-left: 20px;
+            transition: color 0.2s;
+        }
+
+        footer a:hover { color: var(--white); }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 28px; }
+            .stats .container { flex-wrap: wrap; gap: 32px; }
+            .steps { grid-template-columns: repeat(2, 1fr); }
+            .cap-grid { grid-template-columns: 1fr; }
+            .pricing-grid { grid-template-columns: 1fr; }
+            header nav { display: none; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container">
+        <a href="https://iriscale.com" class="logo">IriScale</a>
+        <nav>
+            <a href="#how-it-works">How It Works</a>
+            <a href="#capabilities">Capabilities</a>
+            <a href="#pricing">Pricing</a>
+            <a href="https://iriscale.com" rel="noopener">Get Started</a>
+        </nav>
+    </div>
+</header>
+
+<section class="hero">
+    <div class="container">
+        <h1>The First AI That Plans, Recommends, and Executes Your Entire Marketing Operation</h1>
+        <p>IriScale's Chief Marketing Agent connects to 13 live data sources, runs a full marketing health check, builds phased strategies, and executes end to end — content, social, AI search optimization — all in one conversation.</p>
+        <a href="https://iriscale.com" class="btn">Get Started Free</a>
+        <a href="https://iriscale.com/#features" class="btn btn-outline">See Features</a>
+    </div>
+</section>
+
+<div class="stats">
+    <div class="container">
+        <div>
+            <div class="stat-number">19</div>
+            <div class="stat-label">Specialized Skills</div>
+        </div>
+        <div>
+            <div class="stat-number">78</div>
+            <div class="stat-label">Marketing Tools</div>
+        </div>
+        <div>
+            <div class="stat-number">13</div>
+            <div class="stat-label">Live Data Sources</div>
+        </div>
+        <div>
+            <div class="stat-number">6</div>
+            <div class="stat-label">Social Platforms</div>
+        </div>
+    </div>
+</div>
+
+<section id="how-it-works">
+    <div class="container">
+        <h2>How the Chief Marketing Agent Works</h2>
+        <p class="subtitle">Not advice. Not templates. End-to-end marketing execution from a single AI conversation.</p>
+        <div class="steps">
+            <div class="step">
+                <div class="step-icon">&#128269;</div>
+                <h3>Assess</h3>
+                <p>Full marketing health check across your entire operation — what's strong, what's missing, where the gaps are.</p>
+            </div>
+            <div class="step">
+                <div class="step-icon">&#128203;</div>
+                <h3>Strategize</h3>
+                <p>Phased action plans with dependencies, effort estimates, and the single highest-impact next move.</p>
+            </div>
+            <div class="step">
+                <div class="step-icon">&#9997;&#65039;</div>
+                <h3>Create</h3>
+                <p>SEO-optimized blog articles, social posts for 6 platforms, and AI search optimization content.</p>
+            </div>
+            <div class="step">
+                <div class="step-icon">&#128225;</div>
+                <h3>Distribute</h3>
+                <p>Automated publishing to connected social accounts. Opportunity agents monitor Reddit for leads.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="capabilities" class="capabilities">
+    <div class="container">
+        <h2>Platform Capabilities</h2>
+        <p class="subtitle">Everything a marketing department does, powered by AI.</p>
+        <div class="cap-grid">
+            <div class="cap-card">
+                <h3>AI Marketing Strategy</h3>
+                <p>Full marketing assessments, phased action plans, and prioritized recommendations grounded in your actual data.</p>
+            </div>
+            <div class="cap-card">
+                <h3>Content Creation</h3>
+                <p>Blog articles sourced from real customer conversations, landing page copy, and content architecture — all on-brand.</p>
+            </div>
+            <div class="cap-card">
+                <h3>AI Search Optimization</h3>
+                <p>Track and optimize your visibility across ChatGPT, Gemini, Perplexity, Claude, and Copilot search engines.</p>
+            </div>
+            <div class="cap-card">
+                <h3>Social Media Management</h3>
+                <p>Generate, schedule, and publish platform-specific posts across LinkedIn, X, Facebook, Instagram, TikTok, and YouTube.</p>
+            </div>
+            <div class="cap-card">
+                <h3>Competitive Intelligence</h3>
+                <p>Competitor analysis, keyword gap identification, and market positioning insights updated in real time.</p>
+            </div>
+            <div class="cap-card">
+                <h3>Opportunity Discovery</h3>
+                <p>AI agents that monitor Reddit and social channels, scoring and surfacing high-relevance sales and content opportunities.</p>
+            </div>
+            <div class="cap-card">
+                <h3>Buyer Persona Mapping</h3>
+                <p>Extracts buyer personas from your data and maps them to pain points, journeys, and targeted content strategies.</p>
+            </div>
+            <div class="cap-card">
+                <h3>Persistent Knowledge Base</h3>
+                <p>Strategies, analyses, and plans saved automatically. The CMA remembers where you left off between sessions.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="pricing">
+    <div class="container">
+        <h2>Simple, Transparent Pricing</h2>
+        <p class="subtitle">No long-term contracts. Flexible upgrades and downgrades.</p>
+        <div class="pricing-grid">
+            <div class="price-card">
+                <h3>Startup</h3>
+                <div class="price-amount">$199</div>
+                <div class="price-period">per month</div>
+                <a href="https://iriscale.com/#pricing" class="btn">Get Started</a>
+            </div>
+            <div class="price-card">
+                <h3>Small Business</h3>
+                <div class="price-amount">$399</div>
+                <div class="price-period">per month</div>
+                <a href="https://iriscale.com/#pricing" class="btn">Get Started</a>
+            </div>
+            <div class="price-card">
+                <h3>Enterprise</h3>
+                <div class="price-amount">Custom</div>
+                <div class="price-period">contact us</div>
+                <a href="https://iriscale.com/#pricing" class="btn">Contact Sales</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="cta">
+    <div class="container">
+        <h2>Ready to Replace Your Marketing Stack?</h2>
+        <p>One AI. One conversation. Every marketing action.</p>
+        <a href="https://iriscale.com" class="btn">Start Using IriScale</a>
+    </div>
+</section>
+
+<footer>
+    <div class="container">
+        <span>&copy; 2026 IriScale by <a href="https://github.com/justbuild-it">JustBuildIt</a>. All rights reserved.</span>
+        <div>
+            <a href="https://iriscale.com">Website</a>
+            <a href="https://www.linkedin.com/company/iriscale">LinkedIn</a>
+            <a href="https://www.facebook.com/iriscale">Facebook</a>
+            <a href="https://www.instagram.com/iriscale">Instagram</a>
+            <a href="https://github.com/justbuild-it">GitHub</a>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>
