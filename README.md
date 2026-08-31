@@ -1,19 +1,19 @@
 # justbuild-it.github.io
 
-The GitHub Pages site for [IriScale](https://iriscale.com) — the AI-powered B2B marketing platform by JustBuildIt.
+The GitHub Pages site for [Iriscale](https://iriscale.com), the AI search and marketing platform by JustBuildIt.
 
-## About IriScale
+## About Iriscale
 
-IriScale's Chief Marketing Agent is the first AI that plans, recommends, and executes your entire marketing operation. Connected to 13 live data sources — competitors, keywords, content, social channels, and AI search rankings — it runs a full marketing health check, builds phased strategies, and pinpoints the highest-impact next move. Then it executes.
+Get found when people ask AI, not just Google. Iriscale tracks how you show up in Claude, ChatGPT, Gemini, Perplexity and Grok, then writes and publishes the content that closes the gaps.
 
-19 specialized skills. 78 tools. One chat interface. Every marketing action.
+Track. Diagnose. Create. One platform sees where you stand in AI search, tells you exactly what you're missing, and creates the content that fixes it.
 
 **[Visit iriscale.com →](https://iriscale.com)**
 
 ## Links
 
-- [iriscale.com](https://iriscale.com) — Main website
+- [iriscale.com](https://iriscale.com) - Main website
+- [Iriscale Voice](https://github.com/justbuild-it/iriscale_voice) - Open-source voice notifications for coding agents
 - [LinkedIn](https://www.linkedin.com/company/iriscale)
-- [Facebook](https://www.facebook.com/iriscale)
-- [Instagram](https://www.instagram.com/iriscale)
+- [X](https://x.com/iriscale)
 - [GitHub Organization](https://github.com/justbuild-it)
